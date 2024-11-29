@@ -24,11 +24,11 @@ Expected Result:
      ]
     top_n = 3
 
-Output:
+    Output:
 
-Top 3 Sales Performers:
-1. Charlie - $5000.00
-2. David - $4200.00
-3. Alice - $3500.75
+        Top 3 Sales Performers:
+        1. Charlie - $5000.00
+        2. David - $4200.00
+        3. Alice - $3500.75
 
 **Estimation: 0.5MD**
