@@ -14,7 +14,7 @@ Write a Python function generate_sales_report that takes in sales data and gener
 
 Expected Result:
 
-    Input:
+    Input (dynamic):
         sales_data = [
     {"name": "Alice", "sales": 3500.75},
     {"name": "Bob", "sales": 2000.50},
