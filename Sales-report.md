@@ -13,6 +13,7 @@ Write a Python function generate_sales_report that takes in sales data and gener
     top_n (integer): The number of top performers to include in the report.
 
 Expected Result:
+
     Input:
         sales_data = [
     {"name": "Alice", "sales": 3500.75},
