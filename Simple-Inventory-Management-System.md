@@ -45,5 +45,9 @@ Here’s a list of sample products you can use to initialize your inventory:
 `]`
 
 ### Rules:
-1. Use OOP for the implementation
-2. Write unit tests for your newly added methods
+1. Implement the solution using Object-Oriented Programming (OOP).
+2. Develop unit tests for the methods you have added.
+3. Do not use AI tools for the implementation.
+4. Avoid copying solutions from one another.
+
+Good luck!
