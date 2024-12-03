@@ -28,11 +28,7 @@ Display Inventory:
 Show the current inventory in a neat tabular format.
 Example output:
 
-`ID    Name         Quantity
----------------------------
-1     Apples       50
-2     Bananas      30
-3     Oranges      20`
+![image](https://github.com/user-attachments/assets/6c5d76fa-fadd-4d6c-b8fd-d25a45478b65)
 
 **Edge Cases to Handle:**
 Attempting to add a product with a duplicate id.
