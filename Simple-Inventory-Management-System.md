@@ -28,11 +28,11 @@ Display Inventory:
 Show the current inventory in a neat tabular format.
 Example output:
 
-ID    Name         Quantity
+`ID    Name         Quantity
 ---------------------------
 1     Apples       50
 2     Bananas      30
-3     Oranges      20
+3     Oranges      20`
 
 **Edge Cases to Handle:**
 Attempting to add a product with a duplicate id.
@@ -40,13 +40,13 @@ Updating stock or removing a product for a non-existent id.
 Displaying an empty inventory.
 
 Here’s a list of sample products you can use to initialize your inventory:
-products = [
-    {"id": 1, "name": "Apples", "quantity": 50},
-    {"id": 2, "name": "Bananas", "quantity": 30},
-    {"id": 3, "name": "Oranges", "quantity": 20},
-    {"id": 4, "name": "Grapes", "quantity": 40},
-    {"id": 5, "name": "Mangoes", "quantity": 25}
-]
+`products = [`
+    `{"id": 1, "name": "Apples", "quantity": 50},`
+    `{"id": 2, "name": "Bananas", "quantity": 30},`
+    `{"id": 3, "name": "Oranges", "quantity": 20},`
+    `{"id": 4, "name": "Grapes", "quantity": 40},`
+    `{"id": 5, "name": "Mangoes", "quantity": 25}`
+`]`
 
 ### Rules:
 1. Use OOP for the implementation
