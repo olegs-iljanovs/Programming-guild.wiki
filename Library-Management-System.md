@@ -2,14 +2,14 @@
 Create a program to manage books in a library. The program should allow users to add books, borrow books, return books, and view the list of available books.
 
 ## Requirements:
-1. Input Parameters:
+Input Parameters:
 Books: A list of dictionaries, where each dictionary represents a book with:
 id (integer): Unique identifier for the book.
 title (string): Title of the book.
 author (string): Author of the book.
 available (boolean): Availability status (True if available, False if borrowed).
 
-2. ### Features to Implement:
+### Features to Implement:
 
 * Add Book:
 
