@@ -56,26 +56,29 @@ The program should provide a simple interface for library management, with clear
 ### Example Outputs:
 
 Add Book:
+
 Book 'Brave New World' by Aldous Huxley added successfully!
 
 Borrow Book:
+
 You have successfully borrowed '1984' by George Orwell.
 
 If the book is already borrowed:
+
 Sorry, 'The Great Gatsby' is currently unavailable.
 
 Return Book:
+
 Thank you for returning 'The Great Gatsby' by F. Scott Fitzgerald.
 
 If the book is not borrowed:
+
 '1984' is already available in the library.
 
 View Available Books:
 
-ID    Title                       Author
---------------------------------------------
-1     1984                        George Orwell
-2     To Kill a Mockingbird       Harper Lee
+![image](https://github.com/user-attachments/assets/7926ea4a-774d-41c4-968f-7da6d4ec481f)
+
 
 
 ### Rules:
