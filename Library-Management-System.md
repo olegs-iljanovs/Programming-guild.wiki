@@ -9,27 +9,27 @@ title (string): Title of the book.
 author (string): Author of the book.
 available (boolean): Availability status (True if available, False if borrowed).
 
-2. Features to Implement:
+2. ### Features to Implement:
 
-Add Book:
+* Add Book:
 
 Input: id, title, author
 Add the book to the library if the id is unique.
 If the id already exists, reject the addition.
 
-Borrow Book:
+* Borrow Book:
 
 Input: id
 Mark the book as borrowed (available = False) if it is available.
 If the book is already borrowed or does not exist, display an appropriate message.
 
-Return Book:
+* Return Book:
 
 Input: id
 Mark the book as available (available = True) if it exists and is currently borrowed.
 If the book is not borrowed or does not exist, display an appropriate message.
 
-View Available Books:
+* View Available Books:
 
 Display the list of books that are available for borrowing in a tabular format.
 
