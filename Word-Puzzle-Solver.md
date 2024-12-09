@@ -8,4 +8,6 @@ You are tasked with creating a Word Puzzle Solver. The program will take a grid 
         Accept a grid of letters from the user or load a predefined grid.
         Example:
          
-        ![изображение](https://github.com/user-attachments/assets/b5c2bc4a-cfb0-46bb-b460-12d71a66a451)
+        
+![изображение](https://github.com/user-attachments/assets/5c6a7e6e-69ed-4661-be35-5ec5190e2c94)
+
